@@ -1,0 +1,56 @@
+\begin{table}[!htbp]
+\caption{Recovery of a known order on synthetic series built on the sampling
+grids, noise scales and error structures of the four records. All rows except the
+last block share one truth, Eq.~\eqref{eq:truth}, with $A_1=0.6$, $A_2=0.4$,
+$\lambda=2$, so that only the design differs between rows. The order column gives
+$\alpha^*$; the next two columns give the median and the 10th--90th percentile
+range of $\hat\alpha$ over 60 replicates, followed by the median width of the
+95 per cent profile interval and the fraction of replicates in which that interval
+contains $\alpha^*$. \emph{White} uses independent Gaussian errors at the
+residual scale of that record, \emph{block} a moving block resample of the
+record's own residuals with the block length of Section~\ref{sec:dependence};
+marginal variances are identical. The last block repeats the Achoma grid with the
+amplitude split of the Achoma fit itself.}
+\label{tab:synthetic}
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Design & errors & $n$ & $\alpha^*$ & median $\hat\alpha$ & 10--90\% & width & coverage \\
+\midrule
+\multirow{3}{*}{Uniform grid} & white & \multirow{3}{*}{4000} & 1.2 & 1.22 & 1.16--1.38 & 0.32 & 1.00 \\
+ & white &  & 2.5 & 2.50 & 2.47--2.52 & 0.09 & 0.93 \\
+ & white &  & 4.5 & 4.50 & 4.49--4.51 & 0.04 & 0.97 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Gilman} & white & \multirow{3}{*}{62} & 1.2 & 1.22 & 0.05--10.00 & 9.95 & 1.00 \\
+ & white &  & 2.5 & 1.51 & 1.02--10.00 & 9.95 & 0.85 \\
+ & white &  & 4.5 & 5.29 & 1.63--10.00 & 8.53 & 0.93 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Gradenbach} & white & \multirow{3}{*}{6746} & 1.2 & 1.26 & 0.94--4.75 & 5.03 & 0.98 \\
+ & white &  & 2.5 & 2.50 & 2.14--2.93 & 1.21 & 0.97 \\
+ & white &  & 4.5 & 4.48 & 4.32--4.66 & 0.51 & 0.97 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Gradenbach} & block & \multirow{3}{*}{6746} & 1.2 & 4.23 & 0.13--10.00 & 1.64 & 0.45 \\
+ & block &  & 2.5 & 4.65 & 1.36--10.00 & 0.55 & 0.10 \\
+ & block &  & 4.5 & 4.45 & 3.10--8.20 & 0.41 & 0.07 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Achoma} & white & \multirow{3}{*}{45} & 1.2 & 1.17 & 0.05--10.00 & 9.95 & 0.98 \\
+ & white &  & 2.5 & 1.45 & 1.13--7.34 & 9.95 & 0.93 \\
+ & white &  & 4.5 & 4.44 & 2.85--8.73 & 6.96 & 0.90 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Baijiabao} & white & \multirow{3}{*}{2238} & 1.2 & 1.27 & 0.44--10.00 & 9.58 & 0.97 \\
+ & white &  & 2.5 & 2.63 & 1.61--3.49 & 2.75 & 0.92 \\
+ & white &  & 4.5 & 4.49 & 4.05--4.91 & 1.56 & 0.98 \\
+\addlinespace[2pt]
+\multirow{3}{*}{Baijiabao} & block & \multirow{3}{*}{2238} & 1.2 & 1.23 & 0.14--10.00 & 1.73 & 0.38 \\
+ & block &  & 2.5 & 3.04 & 1.11--10.00 & 0.72 & 0.10 \\
+ & block &  & 4.5 & 4.14 & 1.91--10.00 & 0.77 & 0.15 \\
+\addlinespace[2pt]
+\midrule
+\multicolumn{8}{l}{\emph{Same 45 epochs, Achoma's own split of the rise ($A_1=0.34$, $A_2=0.58$, $\lambda\to0$)}}\\
+\addlinespace[2pt]
+\multirow{3}{*}{\emph{Achoma, tail-heavy}} & white & \multirow{3}{*}{45} & 1.2 & 1.24 & 1.16--1.86 & 8.95 & 0.97 \\
+ & white &  & 2.5 & 2.20 & 1.88--3.22 & 2.26 & 0.78 \\
+ & white &  & 4.5 & 3.84 & 3.11--4.86 & 3.01 & 0.85 \\
+\bottomrule
+\end{tabular}
+\end{table}

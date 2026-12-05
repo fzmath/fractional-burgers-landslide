@@ -1,0 +1,36 @@
+{
+  "title": "Fractional Burgers creep inversion pipeline for landslide displacement time series (code and datasets)",
+  "description": "Shared inversion, model-selection and identifiability pipeline for the fractional-order Burgers creep model applied to landslide displacement time series (Gilman, Gradenbach, Achoma, Baijiabao; the restricted Shuping record is covered in the companion application paper). Contains four controlled numerical experiments: (A) a synthetic-data applicability boundary for the fractional model; (B) rolling-origin failure-time forecasts for the Achoma record; (C) parameter identifiability, including profile-likelihood intervals, parameter-bound sensitivity and truncation of the longest record; and (D) recovery of a known order from synthetic series built on the sampling grids, noise scales and error structures of the four records, which separates what the estimator can recover from what the observational designs permit. Code accompanying two companion manuscripts by Wang & Jin (2026): (1) a methods paper, 'Beyond model selection: an identifiability framework for reliable fractional creep inversion', prepared for Mathematical Geosciences; and (2) an application paper, 'Applicability boundary of the fractional Burgers model for landslide failure early warning', Natural Hazards and Earth System Sciences (in review).",
+  "version": "v1.1.0",
+  "creators": [
+    {
+      "name": "Wang, Fuchang",
+      "affiliation": "School of Sciences, University of Emergency Management, Sanhe, Hebei, China"
+    },
+    {
+      "name": "Jin, Zhitong",
+      "affiliation": "School of Sciences, University of Emergency Management, Sanhe, Hebei, China"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "language": "eng",
+  "keywords": [
+    "fractional calculus",
+    "Burgers model",
+    "landslide creep",
+    "early warning",
+    "parameter identifiability",
+    "model selection",
+    "profile likelihood",
+    "synthetic recovery",
+    "moving block bootstrap"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23272103",
+      "relation": "isNewVersionOf",
+      "resource_type": "software"
+    }
+  ]
+}

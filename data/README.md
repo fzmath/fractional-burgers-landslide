@@ -1,8 +1,8 @@
 # Data
 
-**Status: 3 of the 4 time series used by the experiments are already included in
-this repository** (see below); only the NCDC-restricted Baijiabao series must be
-requested separately.
+**Status: 3 of the 4 pipeline time series are already included in this repository**
+(see below); the NCDC-restricted Baijiabao series must be requested separately, and
+the Shuping record belongs to the companion application paper and is not bundled here.
 
 All experiment scripts expect the same simple two-column format:
 
@@ -22,7 +22,7 @@ $env:CREEP_DATA_ROOT = "D:\my_data"
 
 ## Case datasets
 
-### 1. Gilman Creek landslide, Colorado, USA — data/Gilman/timeseries_clean.csv (INCLUDED)
+### 1. Gilman Glacier landslide, Alaska, USA — data/Gilman/timeseries_clean.csv (INCLUDED)
 
 - **Source**: USGS InSAR time series (timeseries_ERA5_demErr_Tintmasked). US Government work, public domain; redistribution permitted.
 - **Reference / download**: USGS EROS InSAR time-series product; request from the USGS.
@@ -47,6 +47,12 @@ $env:CREEP_DATA_ROOT = "D:\my_data"
 - **Source**: National Cryosphere Desert Data Center (NCDC), obtained under a signed **data-use agreement**; **redistribution is not permitted**, so the processed file is not published here either.
 - **DOI**: https://doi.org/10.12072/ncdc.sanxia.db6815.2025  (metadata: https://www.ncdc.ac.cn/portal/metadata/3768727b-13b2-4675-8a00-2d661ec96229)
 - Request access through the NCDC portal, place the file at `data/Baijiabao/timeseries_clean.csv`, then run the Experiment C scripts **without** `--skip Baijiabao`. Until then, use `python step0_reproduce_bench.py --skip Baijiabao` (same for step1/step3) to reproduce the other three cases.
+
+### 5. Shuping landslide, Three Gorges Reservoir, China — NOT INCLUDED (companion paper)
+
+- **Source**: NCDC deformation, rainfall and reservoir-level monitoring data (2021, 2022); **redistribution not permitted**.
+- **DOI**: https://doi.org/10.12072/ncdc.sanxia.db7407.2026
+- The Shuping reservoir-driven reactivation analysis is reported in the companion application paper; no Shuping script or processed file is shipped in this archive.
 
 ## Notes
 
