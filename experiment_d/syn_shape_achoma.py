@@ -9,7 +9,8 @@
 import os, numpy as np, pandas as pd, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, "synthetic_recovery.py"), encoding="utf-8").read()
-ns = {"__name__": "synthetic_recovery"}
+ns = {"__name__": "synthetic_recovery",
+      "__file__": os.path.join(HERE, "synthetic_recovery.py")}
 exec(src.split("rows = []")[0], ns)  # 只加载函数与常量，不跑主循环
 fit_free, kelvin, ALP = ns["fit_free"], ns["kelvin"], ns["ALP_G"]
 CHI2, B = ns["CHI2"], 60
