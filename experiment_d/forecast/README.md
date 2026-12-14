@@ -10,6 +10,7 @@ three compliance shares are re-fitted, so the order is the only thing held.
 | `forecast_leadtime.py` | `forecast_leadtime.csv`: lead time to `delta` = 0.10 / 0.25 / 0.50 for the four records at stated orders (2, 3, 5, 10, and the fitted or interval-end orders), with the profile chi-square difference. Table 7. |
 | `forecast_achoma_prefix.py` | `forecast_achoma_prefix.csv`: Achoma fitted on 70 / 80 / 90 per cent prefixes, forecast to the displacement observed at failure, order free or fixed at 2.976 / 4.456 / 5.000 / 6.321. Table 8. |
 | `prefix_date_all.py` | `prefix_dates_all.csv`: the same prefix test on all four records, at 70 / 80 / 90 per cent, order free or held at the complete-record value; the target is the displacement recorded at the end of each series. Table 9. |
+| `prefix_linear_baseline.py` | `prefix_linear.csv`: the same test with a straight line through the last 5 / 10 / 20 per cent of each prefix instead of the creep law, run to the same displacement. Quoted in Sect. 5.5. |
 | `fig_forecast_cap.py` | `forecast_gradenbach_dense.csv` (cached scan over order 2.0-8.0 in steps of 0.2) and the two panels of Fig. 5. |
 | `verify_forecast.py` | independent checks: every extrapolated crossing reproduces `y(1) + delta` to 1e-10, every Achoma forecast hits the observed failure displacement, and the fitted order is re-obtained from five-parameter `least_squares` at 40 random starts. |
 
