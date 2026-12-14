@@ -1,0 +1,18 @@
+# Time to a further rise (Sect. 5.3, Table 7, Table 8, Fig. 5)
+
+The fits of `../fits_share.json` are continued past the last observation and the
+time is recorded at which the normalised rise grows by a further fraction
+`delta` of the rise already recorded. At every order the retardation rate and the
+three compliance shares are re-fitted, so the order is the only thing held.
+
+| file | what it produces |
+| --- | --- |
+| `forecast_leadtime.py` | `forecast_leadtime.csv`: lead time to `delta` = 0.10 / 0.25 / 0.50 for the four records at stated orders (2, 3, 5, 10, and the fitted or interval-end orders), with the profile chi-square difference. Table 7. |
+| `forecast_achoma_prefix.py` | `forecast_achoma_prefix.csv`: Achoma fitted on 70 / 80 / 90 per cent prefixes, forecast to the displacement observed at failure, order free or fixed at 2.976 / 4.456 / 5.000 / 6.321. Table 8. |
+| `fig_forecast_cap.py` | `forecast_gradenbach_dense.csv` (cached scan over order 2.0-8.0 in steps of 0.2) and the two panels of Fig. 5. |
+| `verify_forecast.py` | independent checks: every extrapolated crossing reproduces `y(1) + delta` to 1e-10, every Achoma forecast hits the observed failure displacement, and the fitted order is re-obtained from five-parameter `least_squares` at 40 random starts. |
+
+Records are the cleaned series of `../../data` (see the top-level README); the
+scripts read them from the local audit directory and write their tables beside
+themselves. `delta` and the ten-record-length search horizon are the only free
+settings, and both are stated in the caption of Table 7.
