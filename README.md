@@ -2,7 +2,7 @@
 
 **Code accompanying Wang & Jin (2026), two companion manuscripts:**
 
-1. *Beyond model selection: an identifiability framework for reliable fractional creep inversion* — methods paper, prepared for **Mathematical Geosciences**.
+1. *Bound and scale dependence in the inversion of fractional-order creep models for landslide records* — methods paper, prepared for **Engineering Geology**.
 2. *Applicability boundary of the fractional Burgers model for landslide failure early warning* — **Natural Hazards and Earth System Sciences** (in review; application paper).
 
 This repository hosts the shared pipeline and the four controlled numerical experiments that establish **when** the fractional-order Burgers model is (and is not) trustworthy for landslide creep analysis and failure-time estimation. The observational records are summarized below; the Shuping record is NCDC-restricted and its reservoir analysis is reported in the companion application paper, so its scripts and data are not bundled in this release.
