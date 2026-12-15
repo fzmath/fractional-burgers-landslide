@@ -17,18 +17,17 @@ model is recorded.
 Output: box_sensitivity.csv.  The profile cut itself is drawn by replot_profile.py, in
 units of the residual variance of the fractional model.
 """
-import json, os, pathlib, time
+import json, os, time
 import numpy as np
 import pandas as pd
 from scipy.optimize import lsq_linear, least_squares
 
-OUT = str(pathlib.Path(os.environ.get("BOUNDS_OUT", pathlib.Path(__file__).parent)))
-ROOT = pathlib.Path(os.environ.get("CREEP_DATA_ROOT", r"G:\2026分数阶"))
+OUT = r"G:\2026分数阶\LaTeX论文\_audit_unified_bounds"
 DATA = {
-    "Gilman": ROOT / "Gilman" / "preprocessed_data" / "timeseries_clean.csv",
-    "Gradenbach": ROOT / "AcceleratingCreep" / "processed" / "timeseries_clean.csv",
-    "Achoma": ROOT / "Achoma" / "processed" / "timeseries_clean.csv",
-    "Baijiabao": ROOT / "白家包" / "processed" / "timeseries_clean.csv",
+    "Gilman": r"G:\2026分数阶\Gilman\preprocessed_data\timeseries_clean.csv",
+    "Gradenbach": r"G:\2026分数阶\AcceleratingCreep\processed\timeseries_clean.csv",
+    "Achoma": r"G:\2026分数阶\Achoma\processed\timeseries_clean.csv",
+    "Baijiabao": r"G:\2026分数阶\白家包\processed\timeseries_clean.csv",
 }
 A_LO, A_HI = 0.05, 10.0
 ALP_G = np.linspace(A_LO, A_HI, 120)
@@ -68,7 +67,7 @@ def solve_lin(A, y, a0, share):
 
 rows = []
 for site, path in DATA.items():
-    d = pd.read_csv(str(path), encoding="utf-8-sig")
+    d = pd.read_csv(path, encoding="utf-8-sig")
     t = d["t"].values.astype(float)
     y = d["strain"].values.astype(float)
     T = t.max() - t.min()
@@ -88,7 +87,7 @@ for site, path in DATA.items():
             prof[i], plam[i] = best[0], best[1]
 
         c1, r1 = solve_lin(np.column_stack([np.ones_like(tau), tau]), yy,
-                           cfg["a0"], cfg["share"])
+                           (-2.0, 2.0), (0.0, 2.0))
 
         def res(p):
             A0, A1, A2, lam, a = p
