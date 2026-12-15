@@ -75,7 +75,7 @@ about 1 s at \(n=6746\) and 0.65 s at \(n=45\).
 | `results/synthetic_recovery.csv` | one row per replicate: site, mode, \(n\), \(\sigma\), \(\alpha^*\), \(\hat\alpha\), interval, width, coverage flag |
 | `results/synthetic_summary.csv` | per-cell median, 10th and 90th percentiles, median width, coverage |
 | `results/syn_shape_achoma.csv` | per-replicate output of the tail-heavy block |
-| `forecast/` | time to a further rise on the fitted records (Sect. 5.3, Tables 7-8, Fig. 5); see `forecast/README.md` |
+| `forecast/` | time to a further rise on the fitted records (Sect. 5.3, Tables 7-9, Fig. 5); see `forecast/README.md` |
 | `bounds/` | the admissible box of Sect. 4.3: Table 4 (order bound), Table 5 (shares and rate) and Fig. 4 (profiles); see `bounds/README.md` |
 
 ## Reproducing
