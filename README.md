@@ -166,7 +166,7 @@ All statistics are computed from the single set of fits in `manuscript/tables/fi
   url    = {https://doi.org/10.5281/zenodo.23272102},
   note   = {Concept DOI covering all versions, always resolves to the latest release.
             Code accompanying two companion manuscripts: a methods paper (prepared
-            for Mathematical Geosciences) and an application paper (in review,
+            for Engineering Geology) and an application paper (in review,
             Natural Hazards and Earth System Sciences)}
 }
 ```
